@@ -1,4 +1,3 @@
-
 describe('SauceDemo authentication', () => {
   beforeEach(() => {
     cy.visit('/');
